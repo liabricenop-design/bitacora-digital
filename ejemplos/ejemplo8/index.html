@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Estilo Responsivo</title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css">
+	</head>
+<body>
+
+	<script>
+		document.addEventListener("DOMContentLoaded",function(){
+			const slides= document.querySelector('.slides');
+			if (!slides) return;
+			let index=0;
+			const totalSlides=document.querySelectorAll('.slide').length;
+			setInterval(() => {
+				index=(index+1) % totalSlides;
+				slides.style.transform=`translateX(-${index* 100}%)`;
+			}, 3000);
+
+		});
+	</script>
+	<header>
+		<h1>Mi Pagina Responsiva</h1>
+		<div class="menu-icon" onclick="toggleMenu()">&#9776;
+		</div>
+		<nav id="navMenu">
+			<ul>
+				<li><a href="#">Inicio</a></li>
+				<li><a href="#">Acerca de</a></li>
+				<li><a href="#">Servicios </a></li>
+				<li><a href="#">Contacto</a></li>
+			</ul>
+		</nav>
+	</header>
+	<section class="slider">
+    <div class="slides">
+
+        <div class="slide">
+            <img src="img/slides1.jpg" alt="TDAH 1">
+        </div>
+
+        <div class="slide">
+            <img src="img/slides2.jpg" alt="TDAH 2">
+        </div>
+
+        <div class="slide">
+            <img src="img/slides3.jpg" alt="TDAH 3">
+        </div>
+
+    </div>
+</section>
+    <div class="container">
+    	<div class="main-content">
+    		<div class="info-section">
+    			<div class="info-text">
+    				<h2>bienvenidos</h2>
+    				<p>El apoyo emocional es esencial porque las personas con TDAH pueden experimentar frustración, inseguridad o sentirse incomprendidas debido a dificultades diarias. Escuchar activamente sin juzgar ayuda a que expresen emociones y preocupaciones con confianza. Es importante validar sus sentimientos y enseñar estrategias para manejar el estrés, como respiración profunda o pausas conscientes. Fomentar intereses personales fortalece la autoestima y permite experimentar éxito en áreas donde destacan. También ayuda enseñar habilidades sociales, como esperar turnos o reconocer emociones propias y ajenas. Evitar comparaciones con otras personas previene sentimientos de inferioridad.</p>
+    			</div>
+    		         <div class="info-image">
+    			<img src="img/foto.jpg" alt="image representativa"></div>
+    		</div>
+    	</div>
+    </div>
+    	<div class="sidebar">
+    		<div class="sidebae-content">
+    			<div class="video-selection">
+    				<h3>video destacado</h3>
+    				<iframe src="https://www.youtube.com/embed/RQqZuYUxg_I?si=1tlAmq_3y-0U_GYl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <footer>
+    	<p>Derechos de autor &copy; 2026 - briceno pena lia fernanda</p>
+    </footer>
+    <script>
+    	function toggleMenu(){
+    		const navMenu=document.getElementByld("navMenu");
+    		navMenu.classList.toggle("responsive")
+    	}
+    </script>
+</body>
+</html>

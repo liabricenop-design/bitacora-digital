@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto | TDAH</title>
+<link rel="icon" href="img/icono1.jpg" type="image/jpg">
+<link rel="shortcut icon" href="img/icono1.jpg" type="image/jpg">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Fuera del Algoritmo</h1>
+
+<span class="menu-icon" onclick="toggleMenu()">☰</span>
+
+</header>
+
+<nav id="navMenu">
+
+<ul>
+
+<li><a href="index.html">Inicio</a></li>
+<li><a href="tdah.html">¿Qué es?</a></li>
+<li><a href="mitos.html">Mitos</a></li>
+<li><a href="apoyo.html">Apoyo</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+
+</nav>
+<div class="container">
+
+<div class="main-content">
+
+<h2>Recursos confiables sobre el TDAH</h2>
+
+<p>
+Si necesitas información profesional, apoyo emocional o aprender más
+sobre el Trastorno por Déficit de Atención e Hiperactividad,
+puedes visitar las siguientes organizaciones internacionales.
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<h3>Organización Mundial de la Salud</h3>
+<p>
+Información científica y recomendaciones sobre salud mental
+y neurodesarrollo.
+</p>
+<a class="btn" href="https://www.who.int" target="_blank">
+Visitar sitio
+</a>
+</div>
+
+<div class="contact-card">
+<h3>UNICEF</h3>
+<p>
+Apoyo al bienestar infantil y educativo con recursos para familias
+y estudiantes.
+</p>
+<a class="btn" href="https://www.unicef.org" target="_blank">
+Ir a UNICEF
+</a>
+</div>
+
+<div class="contact-card">
+<h3>CDC - Información TDAH</h3>
+<p>
+Guías completas sobre síntomas, diagnóstico y estrategias
+de apoyo para el TDAH.
+</p>
+<a class="btn" href="https://www.cdc.gov/ncbddd/adhd/" target="_blank">
+Leer información
+</a>
+</div>
+
+</div>
+
+<h2>Contacto educativo</h2>
+
+<div class="contact-box">
+<p>
+Este sitio fue creado con fines educativos para promover la
+conciencia social sobre el TDAH y combatir la desinformación.
+</p>
+
+<p><strong>Autora:</strong> Lia Briceño</p>
+<p><strong>Proyecto escolar:</strong> Sitio web con enfoque social</p>
+<p><strong>Año:</strong> 2026</p>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+<h3>💡Consejo</h3>
+<p>
+Buscar información en fuentes oficiales ayuda a evitar mitos
+y comprender mejor el TDAH.
+</p>
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 - Lia Briceño | Proyecto Social TDAH</p>
+
+<div class="contador-box">
+<span class="contador-icono">👁</span>
+<span>Visitas al sitio:</span>
+<span id="visitas" class="contador-numero">...</span>
+</div>
+
+</footer>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+const slides = document.querySelector('.slides');
+if (Islides) return;
+let index = 0;
+const totalSlides = document.querySelectorAll('.slide').length;
+setInterval(() => {
+index = (index + 1) % totalSlides;
+slides.style.transform = `translateX(-${index * 100 }%)`;
+}, 3000);
+});
+function cb(response){
+document.getElementById("visitas").innerText = response.value;
+}
+</script>
+
+<script async src="https://api.countapi.xyz/hit/tdah-lia-2026/visitas?callback=cb"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

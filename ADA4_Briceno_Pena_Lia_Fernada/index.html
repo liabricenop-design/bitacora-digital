@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entendiendo el TDAH</title>
+<link rel="icon" href="img/icono1.jpg" type="image/jpg">
+<link rel="shortcut icon" href="img/icono1.jpg" type="image/jpg">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+<script>
+        document.addEventListener("DOMContentLoaded",function(){
+            const slides= document.querySelector('.slides');
+            if (!slides) return;
+            let index=0;
+            const totalSlides=document.querySelectorAll('.slide').length;
+            setInterval(() => {
+                index=(index+1) % totalSlides;
+                slides.style.transform=`translateX(-${index* 100}%)`;
+            }, 3000);
+
+        });
+    </script>
+<header>
+
+<h1>entendiendo el TDAH</h1>
+
+<span class="menu-icon" onclick="toggleMenu()">☰</span>
+
+</header>
+
+<nav id="navMenu">
+
+<ul>
+
+<li><a href="index.html">Inicio</a></li>
+<li><a href="tdah.html">¿Qué es?</a></li>
+<li><a href="mitos.html">Mitos</a></li>
+<li><a href="apoyo.html">Apoyo</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+
+</nav>
+
+<section class="slider">
+<div class="slides">
+<div class="slide"><img src="img/slides1.jpg"></div>
+<div class="slide"><img src="img/slides2.jpg"></div>
+<div class="slide"><img src="img/slides3.jpg"></div>
+</div>
+</section>
+
+<div class="container">
+
+<div class="main-content">
+<h2>Bienvenido</h2>
+<p>Este sitio busca informar y crear conciencia social sobre el TDAH.</p>
+
+<div class="cards">
+<div class="card"><h3>Informar</h3><p>Conocer qué es el TDAH.</p></div>
+<div class="card"><h3>Comprender</h3><p>Eliminar prejuicios sociales.</p></div>
+<div class="card"><h3>Apoyar</h3><p>Estrategias útiles.</p></div>
+</div>
+
+</div>
+
+<div class="sidebar">
+<h3>Dato importante</h3>
+<p>El TDAH no define la inteligencia.</p>
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 - Lia Briceño | Proyecto Social TDAH</p>
+
+<div class="contador-box">
+<span class="contador-icono">👁️</span>
+<span>Visitas al sitio:</span>
+<span id="visitas" class="contador-numero">...</span>
+</div>
+
+</footer>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+const slides = document.querySelector('.slides');
+if (Islides) return;
+let index = 0;
+const totalSlides = document.querySelectorAll('.slide').length;
+setInterval(() => {
+index = (index + 1) % totalSlides;
+slides.style.transform = `translateX(-${index * 100 }%)`;
+}, 3000);
+});
+function cb(response){
+document.getElementById("visitas").innerText = response.value;
+}
+</script>
+
+<script async src="https://api.countapi.xyz/hit/tdah-lia-2026/visitas?callback=cb"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
